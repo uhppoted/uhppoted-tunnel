@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Updated
+1. Removed SO_REUSEADDR and SO_REUSEPORT - Linux allows active ephemeral UDP ports to be reused
+   (see https://codeberg.org/uhppoted/uhppoted-core/issues/1)
+
 
 ## [0.9.1](https://codeberg.org/uhppoted/uhppoted-tunnel/releases/tag/v0.9.1) - 2026-10-12
 
